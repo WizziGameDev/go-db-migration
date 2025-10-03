@@ -1,0 +1,2 @@
+DROP DATABASE golang_db_migration;
+CREATE DATABASE golang_db_migration;
